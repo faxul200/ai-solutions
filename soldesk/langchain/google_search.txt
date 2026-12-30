@@ -1,8 +1,8 @@
 google_search_id.txt
-807c3137e07ea4c08
+<YOUR_GOOGLE_SEARCH_ENGINE_ID>
 
 google_search_api_key.txt
-AIzaSyCAug-fV39WgiuiPv5_h0JxcB67Uby9DRU
+<YOUR_GOOGLE_API_KEY>
 
 
 https://59e9180c1a3a8c3e00.gradio.live/
